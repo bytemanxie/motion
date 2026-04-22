@@ -1,0 +1,23 @@
+{
+  "name": "remotion-tutorial",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx remotion studio",
+    "render": "npx remotion render",
+    "render:all": "npx remotion render Phase5_MediaShowcase && npx remotion render Phase4_Timeline && npx remotion render Phase3_Animations",
+    "build": "npx remotion bundle"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.448",
+    "@remotion/player": "4.0.448",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.448"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4"
+  }
+}
